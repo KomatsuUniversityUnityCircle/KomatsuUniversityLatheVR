@@ -1,0 +1,2 @@
+# KomatsuUniversityLatheVR
+公立小松大学Unityサークルで制作した旋盤VRシミュレーターです。
